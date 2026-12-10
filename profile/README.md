@@ -1,39 +1,26 @@
 # Orpheus
 
-**Less hype, more products that ship, work, scale and sell.**
+Less hype, more products that ship, work, scale and sell.
 
-We design and build web apps, mobile apps, and AI products for startups and growing businesses.
+We're a software and AI agency in Dhaka, Bangladesh. We build web apps, mobile apps and AI products for startups and growing businesses, and we keep working on them after launch.
 
-## Who we are
+### What we build
 
-Orpheus is a software & AI development agency. We help startups and growing businesses turn ideas into web apps, mobile apps, and AI products that hold up in production.
+- Custom software for running a business, like orders, stock, staff and customers
+- Websites, dashboards and iPhone and Android apps
+- AI features such as LLM assistants, agents, prediction and computer vision
+- Integrations between payments, accounting, CRM and delivery tools
+- Cloud hosting, deployments and monitoring
 
-We get the business, and we sweat the code. We work like part of your team: we ask why before we build, call out shaky ideas early, and hand over code your own engineers won't dread picking up.
+### Our own products
 
-## What we do
+We also run our own SaaS, which teaches us a lot about keeping software healthy long after launch.
 
-- **Custom software**: one simple system for orders, stock, staff, or customers, replacing the spreadsheets and email chains.
-- **Web & mobile apps**: websites, dashboards, and iPhone/Android apps that look right on any screen, load fast, and work even on a weak connection.
-- **AI**: LLM features, agents, prediction, and computer vision built into real workflows, not bolted on for show.
-- **Automation & integrations**: connecting your payments, accounting, CRM, and delivery partners so information moves on its own.
-- **Cloud & DevOps**: reliable hosting, backups, safe deploys, and monitoring that keeps it all running.
+- **[Orbin](https://orbin.online)** · Point of sale for every shop
+- **[Oryn](https://orpheuslimited.com/oryn)** · Customer replies in seconds, not hours
 
-## Our products
+### How we work
 
-We build and run our own SaaS products too, so we know what it takes to keep software alive long after launch day.
+We start by understanding the business, build with care, and keep improving after launch. Clients talk directly to the engineers, see working demos every week, and own the code from day one.
 
-- **[Orbin](https://orbin.online/)**: Point of sale for every shop.
-- **[Oryn](https://orpheuslimited.com/oryn)**: Customer replies in seconds, not hours.
-
-## What we believe
-
-> Good software starts with understanding the business, gets built with care, and keeps improving after launch.
-
-- **AI where it helps**: AI that earns its place in real workflows.
-- **Solid engineering**: fast frontends, reliable APIs, and cloud infrastructure, with testing and monitoring from the start.
-- **Product first**: every screen clear, accessible, and moving the numbers your business cares about.
-- **Full transparency**: you talk directly to the engineers, see working demos every week, and own the code from day one.
-
-## Find us
-
-Based in **Dhaka, Bangladesh** · [orpheuslimited.com](https://orpheuslimited.com) · [info@orpheuslimited.com](mailto:info@orpheuslimited.com)
+[orpheuslimited.com](https://orpheuslimited.com) · [info@orpheuslimited.com](mailto:info@orpheuslimited.com)
