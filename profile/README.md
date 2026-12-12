@@ -32,4 +32,4 @@ We start by understanding the business, build with care, and keep improving afte
 
 ### Work with us
 
-Have a product in mind? Email us at [contact@orpheuslimited.com](mailto:contact@orpheuslimited.com) or see our work at [orpheuslimited.com](https://orpheuslimited.com).
+Have a product in mind? Email us at [info@orpheuslimited.com](mailto:info@orpheuslimited.com) or see our work at [orpheuslimited.com](https://orpheuslimited.com).
